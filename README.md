@@ -1,22 +1,72 @@
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/aslancarlos) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aslancarlos) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aslancarlos) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/aslancarlos) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/uncoded) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/aslancarlos) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/aslancarlos) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/c/aslancarlos) 
+<div align="center">
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Erlang](https://img.shields.io/badge/Erlang-white.svg?style=for-the-badge&logo=erlang&logoColor=a90533) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Perl](https://img.shields.io/badge/perl-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=azure-devops&logoColor=white) ![OpenStack](https://img.shields.io/badge/Openstack-%23f01742.svg?style=for-the-badge&logo=openstack&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![Rails](https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Rancher](https://img.shields.io/badge/rancher-%230075A8.svg?style=for-the-badge&logo=rancher&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=aslancarlos&theme=ayu-mirage&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=aslancarlos&theme=ayu-mirage&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aslancarlos&theme=ayu-mirage&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+# Aslan Carlos
 
+**Sales Engineer · DevSecOps · Machine Identity & Secrets Management**
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+Helping LatAm enterprises secure the identities that don't have a face — workloads, pipelines, services, and AI agents.
 
-### 😂 Random Dev Meme
-<img src="https://random-memer.herokuapp.com/" width="512px"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aslancarlos)
+[![Email](https://img.shields.io/badge/Email-aslancarlos%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:aslancarlos@gmail.com)
+[![X](https://img.shields.io/badge/X-@aslancarlos-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/aslancarlos)
+[![Location](https://img.shields.io/badge/Brazil-009C3B?style=flat-square&logo=googlemaps&logoColor=white)](#)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=aslancarlos&icon=0&color=12)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About
 
+I work at the intersection of **security engineering** and **developer experience**. My day-to-day is helping platform, DevOps, and security teams across Latin America design how their workloads authenticate to each other — without checking in secrets, without long-lived credentials, and without slowing developers down.
+
+```yaml
+role:        Sales Engineer · DevSecOps LatAm
+focus:       Non-Human Identity (NHI) · Machine Identity · Secrets Management
+domains:     Kubernetes · CI/CD · Cloud-native · Zero-Trust workloads
+based_in:    Brazil  →  serving all of LatAm
+currently:   Building public, hands-on explainers for the patterns I deploy in the field
+```
+
+### What I'm building publicly
+
+The repos below are the open companions to the conversations I have with customers — runnable code, real demos, no vendor PDFs.
+
+| Project | Stack | What it shows |
+|---|---|---|
+| [**conjur-explainer**](https://github.com/aslancarlos/conjur-explainer) | TypeScript · React | Interactive walkthrough of CyberArk Conjur on Kubernetes — Spring Boot `authn-jwt` and the .NET Secrets Provider sidecar pattern |
+| [**machine-identity-explainer**](https://github.com/aslancarlos/machine-identity-explainer) | TypeScript · React | SPIFFE/SPIRE, X.509, mTLS and zero-trust workload identity — explained with diagrams you can poke at |
+| [**k8s-eso-shop**](https://github.com/aslancarlos/k8s-eso-shop) | Node.js · K8s | Demo e-commerce app on Kubernetes wired to External Secrets Operator + Conjur, live dashboard and secret-watcher operator (i18n PT/EN/ES) |
+| [**workshop-action**](https://github.com/aslancarlos/workshop-action) | Shell · GitHub Actions | Hands-on workshop integrating GitHub Actions with Palo Alto Networks IDIRA / Secrets Management SaaS |
+| [**conjur-action**](https://github.com/aslancarlos/conjur-action) | Shell · GitHub Actions | Reusable GitHub Action for secure Conjur secret retrieval into workflows |
+| [**appengine-java-conjur**](https://github.com/aslancarlos/appengine-java-conjur) | Java · Spring Boot | Spring Boot on GCP authenticating to Conjur Cloud via `authn-gcp` (federated JWT — no static secrets) |
+
+### Tech I reach for
+
+**Languages** &nbsp; ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-121011?style=flat-square&logo=gnu-bash&logoColor=white)
+
+**Identity & Secrets** &nbsp; ![CyberArk Conjur](https://img.shields.io/badge/CyberArk_Conjur-DA291C?style=flat-square) ![SPIFFE/SPIRE](https://img.shields.io/badge/SPIFFE%2FSPIRE-2D2D2D?style=flat-square) ![Vault](https://img.shields.io/badge/HashiCorp_Vault-000?style=flat-square&logo=vault&logoColor=white) ![OIDC/JWT](https://img.shields.io/badge/OIDC%20%2F%20JWT-000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+
+**Cloud & Platform** &nbsp; ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white) ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+
+**DevSecOps** &nbsp; ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white) ![External Secrets](https://img.shields.io/badge/External_Secrets_Operator-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+
+### Where I focus right now
+
+- **Non-Human Identity is the next decade's identity problem.** Service accounts, CI runners, AI agents, and microservices each need short-lived, attested, auditable credentials — and most orgs are still shipping long-lived API keys in CI variables.
+- **Federated trust over shared secrets.** OIDC / JWT-based authentication (`authn-jwt`, `authn-gcp`, `authn-iam`, IRSA, Workload Identity Federation) is the path forward — I help teams adopt it without rewriting their applications.
+- **Developer experience matters.** A secrets architecture only works if the platform team can hand developers a clean SDK / sidecar / operator that fits their CI/CD flow. That's what most of my public demos try to model.
+
+### GitHub
+
+<div align="center">
+
+![Aslan's GitHub stats](https://github-readme-stats.vercel.app/api?username=aslancarlos&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aslancarlos&layout=compact&hide_border=true&title_color=58A6FF&text_color=C9D1D9&bg_color=0D1117&langs_count=8)
+
+</div>
+
+### Let's talk
+
+If you're an enterprise in LatAm thinking about how your workloads should authenticate, how to retire long-lived secrets from your CI/CD, or how to bring NHI under a single governance model — I'm always up for a conversation.
+
+**→ [linkedin.com/in/aslancarlos](https://linkedin.com/in/aslancarlos)**
