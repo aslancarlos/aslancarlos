@@ -43,7 +43,6 @@ The top row is what I find in most environments. The repos below show how to get
 | Project | What you get |
 |---|---|
 | [**SPIFFEBook**](https://github.com/aslancarlos/SPIFFEBook) | Unofficial pt-BR and Latin American Spanish translation of *Solving the Bottom Turtle*, the reference book on SPIFFE/SPIRE. Read it at [spiffebook.readthedocs.io](https://spiffebook.readthedocs.io/). MkDocs, CC BY 4.0. |
-| [**machine-identity-explainer**](https://github.com/aslancarlos/machine-identity-explainer) | SPIFFE/SPIRE, X.509 SVIDs, mTLS and zero-trust workload identity, with clickable diagrams. TypeScript, React. |
 | [**Machine Identity Academy**](https://academy.machineidentitysecurity.com) | Learning site in PT, EN and ES about secrets, machine identity and AI agent identity. Sign-in with a corporate e-mail. |
 
 **Secrets in Kubernetes**
