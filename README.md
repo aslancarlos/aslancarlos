@@ -32,17 +32,14 @@ currently:   Turning field patterns into open, hands-on demos and learning mater
 ```mermaid
 flowchart LR
   subgraph before["Before: shared secret"]
-    direction LR
-    A1["CI job / pod / agent"] -->|reads| S1[("API key in a variable<br/>valid for months")]
-    S1 -->|calls| R1["Database / cloud API"]
+    A1["CI job, pod or agent"] -->|reads| S1[("API key in a variable,<br/>valid for months")]
+    S1 -->|calls| R1["Database or cloud API"]
   end
   subgraph after["After: federated identity"]
-    direction LR
-    A2["CI job / pod / agent"] -->|"proves who it is<br/>(OIDC JWT, SPIFFE SVID, cloud IAM)"| I2["Identity provider /<br/>Secrets Manager"]
-    I2 -->|"short-lived credential<br/>(minutes)"| A2
-    A2 -->|calls| R2["Database / cloud API"]
+    A2["CI job, pod or agent"] -->|"1. proves who it is<br/>OIDC JWT, SPIFFE SVID, cloud IAM"| I2["Identity provider or<br/>Secrets Manager"]
+    I2 -->|"2. credential valid for minutes"| A2
+    A2 -->|"3. calls"| R2["Database or cloud API"]
   end
-  before ~~~ after
 ```
 
 The left side is what I find in most environments. The repos below show how to move to the right side, one platform at a time.
