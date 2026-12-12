@@ -2,9 +2,9 @@
 
 # Aslan Carlos
 
-**Sales Engineer · DevSecOps · Machine Identity & Secrets Management**
+**Machine Identity Security SME, LatAm · Palo Alto Networks**
 
-I help LatAm enterprises secure the identities that don't have a face: workloads, pipelines, services, and AI agents.
+I help enterprises in Latin America secure the identities that have no face: workloads, pipelines, services and AI agents.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aslancarlos)
 [![Email](https://img.shields.io/badge/Email-aslancarlos%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:aslancarlos@gmail.com)
@@ -16,38 +16,41 @@ I help LatAm enterprises secure the identities that don't have a face: workloads
 
 ---
 
-### Hi, I'm Aslan 👋
+### Hi, I'm Aslan
 
-I spend most of my week with platform, DevOps and security teams across Latin America, helping them answer a question that sounds simple but rarely is: *how should our workloads talk to each other?*
-
-Not the human side. The much messier world where a CI pipeline, a Kubernetes pod, a Lambda function or an AI agent needs a credential, and somebody has to make sure that credential is short‑lived, scoped, attested and auditable. That's the day job, and honestly it's the part of security I find the most fun.
+Most of my week goes to platform, DevOps and security teams across Latin America. The question we work on: how should a CI pipeline, a Kubernetes pod, a Lambda function or an AI agent get a credential, and how do we keep that credential short-lived, scoped, attested and auditable?
 
 ```yaml
-role:        Sales Engineer · DevSecOps LatAm
-focus:       Non-Human Identity (NHI) · Machine Identity · Secrets Management
-domains:     Kubernetes · CI/CD · Cloud-native · Zero-Trust workloads
+role:        Machine Identity Security SME, LatAm @ Palo Alto Networks
+focus:       Non-Human Identity (NHI) · AI agent identity · Secrets Management · Certificates
+domains:     Kubernetes · CI/CD · SPIFFE/SPIRE · Workload identity federation
 based_in:    Brazil, serving all of LatAm
-currently:   Turning the patterns I deploy in the field into open, hands-on demos
+currently:   Turning field patterns into open, hands-on demos and learning material
 ```
 
 ### What I'm building publicly
 
-These are the repos I keep open as companions to customer conversations. Real code, real demos, no vendor slides.
+Companion repos for customer conversations: working code and demos you can run.
 
 | Project | Stack | What it shows |
 |---|---|---|
-| [**conjur-explainer**](https://github.com/aslancarlos/conjur-explainer) | TypeScript · React | An interactive tour of CyberArk Conjur on Kubernetes, covering Spring Boot `authn-jwt` and the .NET Secrets Provider sidecar pattern. |
-| [**machine-identity-explainer**](https://github.com/aslancarlos/machine-identity-explainer) | TypeScript · React | SPIFFE/SPIRE, X.509, mTLS and zero‑trust workload identity, explained with diagrams you can actually click on. |
-| [**k8s-eso-shop**](https://github.com/aslancarlos/k8s-eso-shop) | Node.js · Kubernetes | A demo e‑commerce app on Kubernetes wired to External Secrets Operator and Conjur, with a live dashboard and a tiny secret‑watcher operator. i18n in PT/EN/ES. |
-| [**workshop-action**](https://github.com/aslancarlos/workshop-action) | Shell · GitHub Actions | Hands‑on workshop integrating GitHub Actions with Palo Alto Networks IDIRA / Secrets Management SaaS. |
-| [**conjur-action**](https://github.com/aslancarlos/conjur-action) | Shell · GitHub Actions | A reusable GitHub Action for pulling Conjur secrets safely into workflows. |
-| [**appengine-java-conjur**](https://github.com/aslancarlos/appengine-java-conjur) | Java · Spring Boot | Spring Boot on GCP authenticating to Conjur Cloud via `authn-gcp`, using a federated JWT instead of a static secret. |
+| [**SPIFFEBook**](https://github.com/aslancarlos/SPIFFEBook) | MkDocs · Read the Docs | Unofficial pt-BR and Latin American Spanish translation of *Solving the Bottom Turtle*, the reference book on SPIFFE/SPIRE. Read it at [spiffebook.readthedocs.io](https://spiffebook.readthedocs.io/). CC BY 4.0. |
+| [**machine-identity-explainer**](https://github.com/aslancarlos/machine-identity-explainer) | TypeScript · React | SPIFFE/SPIRE, X.509 SVIDs, mTLS and zero-trust workload identity, with clickable diagrams. |
+| [**conjur-explainer**](https://github.com/aslancarlos/conjur-explainer) | TypeScript · React | Interactive tour of IDIRA Secrets Manager on Kubernetes: `authn-jwt`, Spring Boot SDK injection, the .NET Secrets Provider sidecar and External Secrets Operator. |
+| [**k8s-eso-shop**](https://github.com/aslancarlos/k8s-eso-shop) | Node.js · Kubernetes | Demo e-commerce app wired to External Secrets Operator and IDIRA Secrets Manager, with a live dashboard and a small secret-watcher operator. PT/EN/ES. |
+| [**codesign-workshop**](https://github.com/aslancarlos/codesign-workshop) | Shell · PKCS#11 | Terminal workshop (PT/ES) on HSM-backed code signing through PKCS#11 against a cloud code signing service. |
+| [**workshop-action**](https://github.com/aslancarlos/workshop-action) | Shell · GitHub Actions | Hands-on workshop that connects GitHub Actions to IDIRA Secrets Manager SaaS with OIDC. |
+| [**conjur-action**](https://github.com/aslancarlos/conjur-action) | Shell · GitHub Actions | Reusable GitHub Action that pulls secrets into workflows. |
+| [**appengine-java-conjur**](https://github.com/aslancarlos/appengine-java-conjur) | Java · Spring Boot | Spring Boot on GCP authenticating with `authn-gcp` and a federated JWT instead of a static secret. |
+| [**sdd-template**](https://github.com/aslancarlos/sdd-template) | Markdown | Fork-friendly Spec-Driven Development template: constitution, specs, ADRs and guidance for AI coding agents. |
+
+I also run **[Machine Identity Academy](https://academy.machineidentitysecurity.com)**, a learning site in PT, EN and ES about secrets, machine identity and AI agent identity (sign-in with a corporate e-mail).
 
 ### Tech I reach for
 
 **Languages** &nbsp; ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-121011?style=flat-square&logo=gnu-bash&logoColor=white)
 
-**Identity & Secrets** &nbsp; ![CyberArk Conjur](https://img.shields.io/badge/CyberArk_Conjur-DA291C?style=flat-square) ![SPIFFE/SPIRE](https://img.shields.io/badge/SPIFFE%2FSPIRE-2D2D2D?style=flat-square) ![Vault](https://img.shields.io/badge/HashiCorp_Vault-000?style=flat-square&logo=vault&logoColor=white) ![OIDC/JWT](https://img.shields.io/badge/OIDC%20%2F%20JWT-000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+**Identity & Secrets** &nbsp; ![IDIRA Secrets Manager](https://img.shields.io/badge/IDIRA_Secrets_Manager-FA582D?style=flat-square) ![SPIFFE/SPIRE](https://img.shields.io/badge/SPIFFE%2FSPIRE-2D2D2D?style=flat-square) ![Vault](https://img.shields.io/badge/HashiCorp_Vault-000?style=flat-square&logo=vault&logoColor=white) ![OIDC/JWT](https://img.shields.io/badge/OIDC%20%2F%20JWT-000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=flat-square&logo=microsoft&logoColor=white) ![PKI](https://img.shields.io/badge/PKI_%2F_X.509-2D2D2D?style=flat-square&logo=letsencrypt&logoColor=white)
 
 **Cloud & Platform** &nbsp; ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white) ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 
@@ -55,24 +58,18 @@ These are the repos I keep open as companions to customer conversations. Real co
 
 ### What I think about a lot
 
-**Non‑Human Identity is the identity problem of the next decade.** Every service account, CI runner, microservice and AI agent needs short‑lived, attested, auditable credentials, and most companies are still doing the equivalent of writing the master password on a sticky note in their CI variables.
+**Non-human identities outnumber people.** Service accounts, CI runners, microservices and AI agents all need credentials. In most companies those credentials still sit as long-lived values in CI variables and config files.
 
-**Federated trust beats shared secrets, every time.** OIDC and JWT‑based flows like `authn-jwt`, `authn-gcp`, `authn-iam`, IRSA and Workload Identity Federation are how we get out of the secret‑sprawl spiral. A big part of my job is helping teams adopt them without rewriting their applications from scratch.
+**Federation removes the secret.** OIDC and JWT flows (`authn-jwt`, `authn-gcp`, `authn-iam`, IRSA, Workload Identity Federation) let a workload prove who it is without a stored password. I help teams adopt them without rewriting their applications.
 
-**Developer experience is a security control.** A secrets architecture only works if developers can actually use it. If the SDK is awkward, the sidecar is fragile or the operator hides behind ten YAMLs, people will route around it. Most of my public demos try to model what "easy to use" looks like.
+**AI agents need their own identity.** An agent that acts on behalf of a user should carry an identity of its own, scoped and short-lived, so you can tell what the agent did from what the user did. SPIFFE gives a good base for that.
+
+**Developer experience is a security control.** If the SDK is awkward, the sidecar breaks or the operator needs ten YAML files, developers will route around it. My demos try to show what the easy path looks like.
 
 ### A bit about me
 
-I'm based in Brazil, I work across all of LatAm, and outside of work I tinker with personal automation, home labs, and the occasional side project that probably should have stayed an idea in my notebook. I read a lot, I'm a fan of long espressos, and I'll always say yes to a good architecture conversation.
+I live in Brazil and work across LatAm. Outside work I build home-lab automation and side projects, read a lot and drink long espressos. I'm always up for an architecture conversation.
 
 ### Let's talk
 
-If you're an enterprise in LatAm thinking about how your workloads should authenticate, how to retire long‑lived secrets from your CI/CD, or how to bring Non‑Human Identity under a single governance model, I'd love to chat.
-
-**→ [linkedin.com/in/aslancarlos](https://linkedin.com/in/aslancarlos)**
-
-<div align="center">
-
-<sub>Thanks for stopping by. ⭐ a repo if you find it useful.</sub>
-
-</div>
+If your team is planning how workloads should authenticate, how to retire long-lived secrets from CI/CD, or how to govern non-human and AI agent identities in one place, reach out on **[LinkedIn](https://linkedin.com/in/aslancarlos)**.
