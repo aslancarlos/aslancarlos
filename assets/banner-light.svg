@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Aslan Carlos, AI / Machine Identity Security SME, LatAm. A workload proves its identity and receives a short-lived credential.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Aslan Carlos, AI and Machine Identity Security SME, LatAm. A workload proves its identity and receives a short-lived credential.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3f5f8"/></linearGradient>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#d0d7de" stroke-width="1" opacity=".35"/></pattern>
@@ -9,7 +9,7 @@
   <rect x="56" y="70" width="6" height="96" rx="3" fill="#FA582D"/>
   <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
     <text x="84" y="112" font-size="48" font-weight="700" fill="#1f2328">Aslan Carlos</text>
-    <text x="84" y="150" font-size="22" fill="#59636e">AI / Machine Identity Security SME · LatAm</text>
+    <text x="84" y="150" font-size="22" fill="#59636e">AI and Machine Identity Security SME · LatAm</text>
     <text x="84" y="226" font-size="17" fill="#59636e">Workloads · pipelines · services · AI agents</text>
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
       <rect x="600" y="96" width="176" height="64" rx="10" fill="#ffffff" stroke="#d0d7de"/>

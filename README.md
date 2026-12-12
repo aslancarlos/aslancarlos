@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Aslan Carlos, AI / Machine Identity Security SME, LatAm. A workload proves its identity and receives a short-lived token, with no static secret in the path." src="assets/banner-light.svg" width="100%">
+  <img alt="Aslan Carlos, AI and Machine Identity Security SME, LatAm. A workload proves its identity and receives a short-lived token, with no static secret in the path." src="assets/banner-light.svg" width="100%">
 </picture>
 
 <div align="center">
@@ -15,12 +15,12 @@
 
 ### Hi, I'm Aslan
 
-I work at Palo Alto Networks as the AI / Machine Identity Security SME for Latin America. Most of my week goes to platform, DevOps and security teams working on one question: how should a CI pipeline, a Kubernetes pod, a Lambda function or an AI agent get a credential, and how do we keep that credential short-lived, scoped, attested and auditable?
+I work at Palo Alto Networks as the AI and Machine Identity Security SME for Latin America. Most of my week goes to platform, DevOps and security teams working on one question: how should a CI pipeline, a Kubernetes pod, a Lambda function or an AI agent get a credential, and how do we keep that credential short-lived, scoped, attested and auditable?
 
 <sub>Falo português · Hablo español · Most repos have PT and ES docs.</sub>
 
 ```yaml
-role:        AI / Machine Identity Security SME, LatAm @ Palo Alto Networks
+role:        AI and Machine Identity Security SME, LatAm @ Palo Alto Networks
 focus:       Non-Human Identity (NHI) · AI agent identity · Secrets Management · Certificates
 domains:     Kubernetes · CI/CD · SPIFFE/SPIRE · Workload identity federation
 based_in:    Brazil, serving all of LatAm
