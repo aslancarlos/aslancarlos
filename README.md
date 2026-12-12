@@ -29,20 +29,12 @@ currently:   Turning field patterns into open, hands-on demos and learning mater
 
 ### The pattern behind most of my repos
 
-```mermaid
-flowchart LR
-  subgraph before["Before: shared secret"]
-    A1["CI job, pod or agent"] -->|reads| S1[("API key in a variable,<br/>valid for months")]
-    S1 -->|calls| R1["Database or cloud API"]
-  end
-  subgraph after["After: federated identity"]
-    A2["CI job, pod or agent"] -->|"1. proves who it is<br/>OIDC JWT, SPIFFE SVID, cloud IAM"| I2["Identity provider or<br/>Secrets Manager"]
-    I2 -->|"2. credential valid for minutes"| A2
-    A2 -->|"3. calls"| R2["Database or cloud API"]
-  end
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
+  <img alt="Before: a CI job, pod or agent reads an API key stored in a CI variable for months, then calls the database. After: it proves who it is with an OIDC JWT, SPIFFE SVID or cloud IAM, receives a token valid for minutes, then calls the database with that short-lived credential." src="assets/flow-light.svg" width="100%">
+</picture>
 
-The left side is what I find in most environments. The repos below show how to move to the right side, one platform at a time.
+The top row is what I find in most environments. The repos below show how to get to the bottom row, one platform at a time.
 
 ### Start here
 

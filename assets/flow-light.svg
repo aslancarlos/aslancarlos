@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Before: a CI job, pod or agent reads an API key stored in a variable for months, then calls the database. After: it proves who it is with an OIDC JWT, SPIFFE SVID or cloud IAM, receives a credential valid for minutes, then calls the database.">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA582D"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker>
+  </defs>
+  <rect width="1200" height="360" rx="16" fill="#ffffff"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="52" font-size="15" font-weight="700" fill="#59636e" letter-spacing=".5">BEFORE · shared secret</text>
+    <text x="40" y="212" font-size="15" font-weight="700" fill="#FA582D" letter-spacing=".5">AFTER · federated identity</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" text-anchor="middle">
+    <!-- before -->
+    <rect x="40" y="72" width="220" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="150" y="100" fill="#1f2328" font-weight="700">CI job · pod · agent</text>
+    <text x="150" y="121" fill="#59636e">workload</text>
+    <path d="M262 104H418" stroke="#59636e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#b)"/>
+    <text x="340" y="94" fill="#59636e" font-size="13">reads</text>
+    <rect x="422" y="72" width="300" height="64" rx="10" fill="#f6f8fa" stroke="#cf222e" stroke-width="2"/>
+    <text x="572" y="100" fill="#cf222e" font-weight="700">API key in a CI variable</text>
+    <text x="572" y="121" fill="#59636e">valid for months, copied around</text>
+    <path d="M724 104H880" stroke="#59636e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#b)"/>
+    <text x="802" y="94" fill="#59636e" font-size="13">calls</text>
+    <rect x="884" y="72" width="276" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="1022" y="100" fill="#1f2328" font-weight="700">database · cloud API</text>
+    <text x="1022" y="121" fill="#59636e">trusts whoever has the key</text>
+    <!-- after -->
+    <rect x="40" y="232" width="220" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="150" y="260" fill="#1f2328" font-weight="700">CI job · pod · agent</text>
+    <text x="150" y="281" fill="#59636e">workload</text>
+    <path d="M262 250H456" stroke="#FA582D" stroke-width="2.5" marker-end="url(#a)"/>
+    <text x="359" y="240" fill="#59636e" font-size="13">1 · proves who it is</text>
+    <path d="M458 280H264" stroke="#FA582D" stroke-width="2.5" marker-end="url(#a)"/>
+    <text x="359" y="300" fill="#59636e" font-size="13">2 · token, ttl minutes</text>
+    <rect x="460" y="232" width="360" height="64" rx="10" fill="#f6f8fa" stroke="#FA582D" stroke-width="2"/>
+    <text x="640" y="260" fill="#1f2328" font-weight="700">identity provider</text>
+    <text x="640" y="281" fill="#59636e">OIDC JWT · SPIFFE SVID · cloud IAM</text>
+    <path d="M150 298V330H1022V298" fill="none" stroke="#FA582D" stroke-width="2.5" marker-end="url(#a)"/>
+    <text x="586" y="350" fill="#59636e" font-size="13">3 · calls with a short-lived credential</text>
+    <rect x="884" y="232" width="276" height="64" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="1022" y="260" fill="#1f2328" font-weight="700">database · cloud API</text>
+    <text x="1022" y="281" fill="#59636e">checks identity, not a key</text>
+  </g>
+</svg>
