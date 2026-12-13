@@ -86,11 +86,11 @@ The top row is what I find in most environments. The repos below show how to get
 Updated every morning from [machineidentitysecurity.com](https://www.machineidentitysecurity.com/?lang=en), a daily feed I curate.
 
 <!-- NEWS:START -->
-- `2026-12-11` [NemesIIS attacks now steal ASP.NET machine keys, which stay valid after the patch](https://www.machineidentitysecurity.com/n/39a082dd1c140134cba83060ff5d9742?lang=en)
-- `2026-12-11` [Vite dev server flaw joins KEV after attacks that deploy Havoc](https://www.machineidentitysecurity.com/n/05135b739b79bc5b3ed9981e41f596e9?lang=en)
-- `2026-12-11` [Vendor credentials let attackers reach data on 11 million Avant customers](https://www.machineidentitysecurity.com/n/498bc7d2f8719eaf9676750b32d80529?lang=en)
-- `2026-12-11` [Microsoft patches exploited IIS flaw, urges rotation of ASP.NET machine keys](https://www.machineidentitysecurity.com/n/57685074f62f8ddeed2f89fd85ec9031?lang=en)
-- `2026-12-11` [IIS2Bleed probing begins, putting web.config machine keys at risk of leaking](https://www.machineidentitysecurity.com/n/c88ce3ac6b979191e5cf27d05dc751d1?lang=en)
+- `2026-12-12` [AI Hulud spreads via stolen GitHub tokens and AI coding agent config files](https://www.machineidentitysecurity.com/n/973da8801d75a09f95cd01d224337dcb?lang=en)
+- `2026-12-12` [AI agents plant 123 backdoors on 81 US government servers through NemesIIS](https://www.machineidentitysecurity.com/n/c0970da8cc12568e2dfe9c953273332d?lang=en)
+- `2026-12-12` [Remote access kit abuses Phone Link to read one-time codes](https://www.machineidentitysecurity.com/n/00e233ffd53194b5ed915526f0d6adff?lang=en)
+- `2026-12-12` [Maryland declares emergency after attacks it blames on AI hit unemployment system](https://www.machineidentitysecurity.com/n/46138a29be8210acb9f3565ba2a7ae4f?lang=en)
+- `2026-12-12` [COBA implant hides in Microsoft-signed DLL without breaking the signature](https://www.machineidentitysecurity.com/n/486f870c79510c7cde4b56869b119b47?lang=en)
 <!-- NEWS:END -->
 
 ### What I think about a lot
