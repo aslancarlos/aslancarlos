@@ -86,11 +86,11 @@ The top row is what I find in most environments. The repos below show how to get
 Updated every morning from [machineidentitysecurity.com](https://www.machineidentitysecurity.com/?lang=en), a daily feed I curate.
 
 <!-- NEWS:START -->
-- `2026-12-12` [AI Hulud spreads via stolen GitHub tokens and AI coding agent config files](https://www.machineidentitysecurity.com/n/973da8801d75a09f95cd01d224337dcb?lang=en)
-- `2026-12-12` [AI agents plant 123 backdoors on 81 US government servers through NemesIIS](https://www.machineidentitysecurity.com/n/c0970da8cc12568e2dfe9c953273332d?lang=en)
-- `2026-12-12` [Remote access kit abuses Phone Link to read one-time codes](https://www.machineidentitysecurity.com/n/00e233ffd53194b5ed915526f0d6adff?lang=en)
-- `2026-12-12` [Maryland declares emergency after attacks it blames on AI hit unemployment system](https://www.machineidentitysecurity.com/n/46138a29be8210acb9f3565ba2a7ae4f?lang=en)
-- `2026-12-12` [COBA implant hides in Microsoft-signed DLL without breaking the signature](https://www.machineidentitysecurity.com/n/486f870c79510c7cde4b56869b119b47?lang=en)
+- `2026-12-13` [NemesIIS moves to Sorry ransomware, hitting 3,395 servers](https://www.machineidentitysecurity.com/n/cd3658ee5ed5bfd92b197d168f2c39dd?lang=en)
+- `2026-12-13` [FreePBX AWS image reused one OAuth signing key across every instance](https://www.machineidentitysecurity.com/n/03747fa16ead03bbdd2a5f737f520a53?lang=en)
+- `2026-12-13` [Letta exposes PostgreSQL with default password and agents' API keys](https://www.machineidentitysecurity.com/n/1f0355a32ab0fde6c16209cd01c35702?lang=en)
+- `2026-12-13` [AI agent spent 54 hours inside a South American financial firm, Group-IB says](https://www.machineidentitysecurity.com/n/670672a2b8cb4ea1fb1dc88f5c8d18a7?lang=en)
+- `2026-12-13` [Fake Anthropic packages on PyPI steal API keys and overwrite the official SDK](https://www.machineidentitysecurity.com/n/68aa8533e5ab9cb93c3b2dc18867d1c6?lang=en)
 <!-- NEWS:END -->
 
 ### What I think about a lot
