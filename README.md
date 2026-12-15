@@ -86,11 +86,11 @@ The top row is what I find in most environments. The repos below show how to get
 Updated every morning from [machineidentitysecurity.com](https://www.machineidentitysecurity.com/?lang=en), a daily feed I curate.
 
 <!-- NEWS:START -->
-- `2026-12-13` [NemesIIS moves to Sorry ransomware, hitting 3,395 servers](https://www.machineidentitysecurity.com/n/cd3658ee5ed5bfd92b197d168f2c39dd?lang=en)
-- `2026-12-13` [FreePBX AWS image reused one OAuth signing key across every instance](https://www.machineidentitysecurity.com/n/03747fa16ead03bbdd2a5f737f520a53?lang=en)
-- `2026-12-13` [Letta exposes PostgreSQL with default password and agents' API keys](https://www.machineidentitysecurity.com/n/1f0355a32ab0fde6c16209cd01c35702?lang=en)
-- `2026-12-13` [AI agent spent 54 hours inside a South American financial firm, Group-IB says](https://www.machineidentitysecurity.com/n/670672a2b8cb4ea1fb1dc88f5c8d18a7?lang=en)
-- `2026-12-13` [Fake Anthropic packages on PyPI steal API keys and overwrite the official SDK](https://www.machineidentitysecurity.com/n/68aa8533e5ab9cb93c3b2dc18867d1c6?lang=en)
+- `2026-12-14` [Vite flaw exploited to steal Claude Code, Codex and Gemini CLI credentials](https://www.machineidentitysecurity.com/n/7bb9572f2d6a1cc7a8368cae972d5c80?lang=en)
+- `2026-12-14` [Hijacked DEUTZ SerDia updater pushes credential collectors to enterprise devices](https://www.machineidentitysecurity.com/n/dbe3e58ab6846be2558ece52d0dd7f86?lang=en)
+- `2026-12-14` [NemesIIS attacks move to ransomware and ASP.NET machine key theft on IIS servers](https://www.machineidentitysecurity.com/n/0d2ec6cabbd467612a3b2b177a42c824?lang=en)
+- `2026-12-14` [LOT Polish Airlines loses passenger data after a vendor's credentials are stolen](https://www.machineidentitysecurity.com/n/07746e368c3f57ebacf3e57e03e62fda?lang=en)
+- `2026-12-14` [FortiManager and FortiAnalyzer auth bypass exploited without credentials](https://www.machineidentitysecurity.com/n/28a0ba92440db09b2b09ecc1c086ad5c?lang=en)
 <!-- NEWS:END -->
 
 ### What I think about a lot
