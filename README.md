@@ -86,11 +86,11 @@ The top row is what I find in most environments. The repos below show how to get
 Updated every morning from [machineidentitysecurity.com](https://www.machineidentitysecurity.com/?lang=en), a daily feed I curate.
 
 <!-- NEWS:START -->
-- `2026-12-15` [Suspected AI agent exploits critical Citrix NetScaler SVM flaw](https://www.machineidentitysecurity.com/n/0523098e828357b03b3ebaa9c5fbdfee?lang=en)
-- `2026-12-15` [NemesIIS: Wiz finds payloads on 6,000 VMs, stolen machine keys and cloud credentials](https://www.machineidentitysecurity.com/n/2c69c9e59826e0d67b0903d54e9a01fd?lang=en)
-- `2026-12-15` [CISA adds exploited vCenter SSO and ONLYOFFICE Workspace flaws to KEV](https://www.machineidentitysecurity.com/n/4c54a2c7e8508ba133b569515a8e48fb?lang=en)
-- `2026-12-15` [Worm now exploits the NemesIIS flaw on IIS servers on its own](https://www.machineidentitysecurity.com/n/69cb2faea04d6df8fcec4efae854a957?lang=en)
-- `2026-12-15` [Popup Maker remote notice planted a fake plugin on WordPress sites](https://www.machineidentitysecurity.com/n/2723407d5b9b55d98db6f52bce024cf9?lang=en)
+- `2026-12-16` [CVSS 10 SAML flaw in SAP NetWeaver grants super user access and is under attack](https://www.machineidentitysecurity.com/n/0eecceb0a81cafb360e63a7602e8793b?lang=en)
+- `2026-12-16` [Hijacked GitHub accounts of Redis engineers used to dump CI secrets](https://www.machineidentitysecurity.com/n/30405243c63fcec111f1c4ba3e311c5e?lang=en)
+- `2026-12-16` [Attacker stole vCenter SAML signing key after exploiting CVE-2026-123903](https://www.machineidentitysecurity.com/n/71b42a82d31db3536f10fcdaace2f0cc?lang=en)
+- `2026-12-16` [Shellpanel campaign hijacks GitHub CI and harvests 195,000 credentials](https://www.machineidentitysecurity.com/n/88607fb113cd98eec967cacb0c30b55b?lang=en)
+- `2026-12-16` [Veeam Recovery Orchestrator exposes an auth key that lets local users run code](https://www.machineidentitysecurity.com/n/7ef80e5003cc0f8b02c0902b12478028?lang=en)
 <!-- NEWS:END -->
 
 ### What I think about a lot
