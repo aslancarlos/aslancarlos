@@ -86,11 +86,11 @@ The top row is what I find in most environments. The repos below show how to get
 Updated every morning from [machineidentitysecurity.com](https://www.machineidentitysecurity.com/?lang=en), a daily feed I curate.
 
 <!-- NEWS:START -->
-- `2026-12-14` [Vite flaw exploited to steal Claude Code, Codex and Gemini CLI credentials](https://www.machineidentitysecurity.com/n/7bb9572f2d6a1cc7a8368cae972d5c80?lang=en)
-- `2026-12-14` [Hijacked DEUTZ SerDia updater pushes credential collectors to enterprise devices](https://www.machineidentitysecurity.com/n/dbe3e58ab6846be2558ece52d0dd7f86?lang=en)
-- `2026-12-14` [NemesIIS attacks move to ransomware and ASP.NET machine key theft on IIS servers](https://www.machineidentitysecurity.com/n/0d2ec6cabbd467612a3b2b177a42c824?lang=en)
-- `2026-12-14` [LOT Polish Airlines loses passenger data after a vendor's credentials are stolen](https://www.machineidentitysecurity.com/n/07746e368c3f57ebacf3e57e03e62fda?lang=en)
-- `2026-12-14` [FortiManager and FortiAnalyzer auth bypass exploited without credentials](https://www.machineidentitysecurity.com/n/28a0ba92440db09b2b09ecc1c086ad5c?lang=en)
+- `2026-12-15` [Suspected AI agent exploits critical Citrix NetScaler SVM flaw](https://www.machineidentitysecurity.com/n/0523098e828357b03b3ebaa9c5fbdfee?lang=en)
+- `2026-12-15` [NemesIIS: Wiz finds payloads on 6,000 VMs, stolen machine keys and cloud credentials](https://www.machineidentitysecurity.com/n/2c69c9e59826e0d67b0903d54e9a01fd?lang=en)
+- `2026-12-15` [CISA adds exploited vCenter SSO and ONLYOFFICE Workspace flaws to KEV](https://www.machineidentitysecurity.com/n/4c54a2c7e8508ba133b569515a8e48fb?lang=en)
+- `2026-12-15` [Worm now exploits the NemesIIS flaw on IIS servers on its own](https://www.machineidentitysecurity.com/n/69cb2faea04d6df8fcec4efae854a957?lang=en)
+- `2026-12-15` [Popup Maker remote notice planted a fake plugin on WordPress sites](https://www.machineidentitysecurity.com/n/2723407d5b9b55d98db6f52bce024cf9?lang=en)
 <!-- NEWS:END -->
 
 ### What I think about a lot
