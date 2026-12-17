@@ -86,11 +86,11 @@ The top row is what I find in most environments. The repos below show how to get
 Updated every morning from [machineidentitysecurity.com](https://www.machineidentitysecurity.com/?lang=en), a daily feed I curate.
 
 <!-- NEWS:START -->
-- `2026-12-16` [CVSS 10 SAML flaw in SAP NetWeaver grants super user access and is under attack](https://www.machineidentitysecurity.com/n/0eecceb0a81cafb360e63a7602e8793b?lang=en)
-- `2026-12-16` [Hijacked GitHub accounts of Redis engineers used to dump CI secrets](https://www.machineidentitysecurity.com/n/30405243c63fcec111f1c4ba3e311c5e?lang=en)
-- `2026-12-16` [Attacker stole vCenter SAML signing key after exploiting CVE-2026-123903](https://www.machineidentitysecurity.com/n/71b42a82d31db3536f10fcdaace2f0cc?lang=en)
-- `2026-12-16` [Shellpanel campaign hijacks GitHub CI and harvests 195,000 credentials](https://www.machineidentitysecurity.com/n/88607fb113cd98eec967cacb0c30b55b?lang=en)
-- `2026-12-16` [Veeam Recovery Orchestrator exposes an auth key that lets local users run code](https://www.machineidentitysecurity.com/n/7ef80e5003cc0f8b02c0902b12478028?lang=en)
+- `2026-12-17` [Microsoft confirms IIS2Bleed exploitation, leaking ASP.NET machine keys](https://www.machineidentitysecurity.com/n/16149837b78154fcb16a4d1335165f2e?lang=en)
+- `2026-12-17` [Anthropic confirms breach of business systems, says models were not reached](https://www.machineidentitysecurity.com/n/73d64d2d3f5f498bd686821da7f1e27a?lang=en)
+- `2026-12-17` [Redis replaces signing key after intrusion using GitHub tokens](https://www.machineidentitysecurity.com/n/d5919981e485d14848ee31541ce54992?lang=en)
+- `2026-12-17` [Barracuda warns of attacks giving root on Email Security Gateway without login](https://www.machineidentitysecurity.com/n/f30141e5387ca9d0a531828938f059c7?lang=en)
+- `2026-12-17` [Attackers copy data from a US Justice Department alerting server](https://www.machineidentitysecurity.com/n/02cc7869213cb1c6ac2ed249792e3274?lang=en)
 <!-- NEWS:END -->
 
 ### What I think about a lot
