@@ -86,11 +86,11 @@ The top row is what I find in most environments. The repos below show how to get
 Updated every morning from [machineidentitysecurity.com](https://www.machineidentitysecurity.com/?lang=en), a daily feed I curate.
 
 <!-- NEWS:START -->
-- `2026-12-17` [Microsoft confirms IIS2Bleed exploitation, leaking ASP.NET machine keys](https://www.machineidentitysecurity.com/n/16149837b78154fcb16a4d1335165f2e?lang=en)
-- `2026-12-17` [Anthropic confirms breach of business systems, says models were not reached](https://www.machineidentitysecurity.com/n/73d64d2d3f5f498bd686821da7f1e27a?lang=en)
-- `2026-12-17` [Redis replaces signing key after intrusion using GitHub tokens](https://www.machineidentitysecurity.com/n/d5919981e485d14848ee31541ce54992?lang=en)
-- `2026-12-17` [Barracuda warns of attacks giving root on Email Security Gateway without login](https://www.machineidentitysecurity.com/n/f30141e5387ca9d0a531828938f059c7?lang=en)
-- `2026-12-17` [Attackers copy data from a US Justice Department alerting server](https://www.machineidentitysecurity.com/n/02cc7869213cb1c6ac2ed249792e3274?lang=en)
+- `2026-12-18` [LiteLLM patches flaws that hand over provider keys and proxy admin control](https://www.machineidentitysecurity.com/n/d3e2334141271a3e7c4d57e4aa73b34b?lang=en)
+- `2026-12-18` [SSRF in VMware products exposes a privileged Kubernetes service account](https://www.machineidentitysecurity.com/n/7b8e3adde0e882754ead7a8c9482d9ff?lang=en)
+- `2026-12-18` [Unit 42 ties six The Com clusters to extortion built on stolen OAuth and session tokens](https://www.machineidentitysecurity.com/n/9b0476340146385d3f99383ad2f7dbef?lang=en)
+- `2026-12-18` [SonicWall SMA 1000 management API skips authentication, possible exploitation](https://www.machineidentitysecurity.com/n/ae1ccf3c27d81334bcaade8f62c444f3?lang=en)
+- `2026-12-18` [Critical Keycloak flaw lets attackers log in as any user through an external IdP](https://www.machineidentitysecurity.com/n/cb714370a11edf38a43e7179627ccf4e?lang=en)
 <!-- NEWS:END -->
 
 ### What I think about a lot
