@@ -86,11 +86,11 @@ The top row is what I find in most environments. The repos below show how to get
 Updated every morning from [machineidentitysecurity.com](https://www.machineidentitysecurity.com/?lang=en), a daily feed I curate.
 
 <!-- NEWS:START -->
+- `2026-12-19` [Five fake AI apps on the App Store hijacked Facebook sessions after 2FA](https://www.machineidentitysecurity.com/n/492f9b46b46e28d3ce7da650cfe723e5?lang=en)
+- `2026-12-19` [Brazil AI bill draft gives CBIA a say over security incident reporting](https://www.machineidentitysecurity.com/n/3caf9b93aa12a263d2c264c6a308465c?lang=en)
+- `2026-12-19` [Brazil's Planejar confirms unauthorized access to planners' emails and passwords](https://www.machineidentitysecurity.com/n/603b7d0db234aba49d46fd7c62e05b1b?lang=en)
+- `2026-12-18` [LiteLLM fixes 9.8 flaw that grants proxy admin without login](https://www.machineidentitysecurity.com/n/29a11162872651599f6ab3e130e7a342?lang=en)
 - `2026-12-18` [LiteLLM patches flaws that hand over provider keys and proxy admin control](https://www.machineidentitysecurity.com/n/d3e2334141271a3e7c4d57e4aa73b34b?lang=en)
-- `2026-12-18` [SSRF in VMware products exposes a privileged Kubernetes service account](https://www.machineidentitysecurity.com/n/7b8e3adde0e882754ead7a8c9482d9ff?lang=en)
-- `2026-12-18` [Unit 42 ties six The Com clusters to extortion built on stolen OAuth and session tokens](https://www.machineidentitysecurity.com/n/9b0476340146385d3f99383ad2f7dbef?lang=en)
-- `2026-12-18` [SonicWall SMA 1000 management API skips authentication, possible exploitation](https://www.machineidentitysecurity.com/n/ae1ccf3c27d81334bcaade8f62c444f3?lang=en)
-- `2026-12-18` [Critical Keycloak flaw lets attackers log in as any user through an external IdP](https://www.machineidentitysecurity.com/n/cb714370a11edf38a43e7179627ccf4e?lang=en)
 <!-- NEWS:END -->
 
 ### What I think about a lot
