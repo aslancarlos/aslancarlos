@@ -86,11 +86,11 @@ The top row is what I find in most environments. The repos below show how to get
 Updated every morning from [machineidentitysecurity.com](https://www.machineidentitysecurity.com/?lang=en), a daily feed I curate.
 
 <!-- NEWS:START -->
-- `2026-12-19` [Five fake AI apps on the App Store hijacked Facebook sessions after 2FA](https://www.machineidentitysecurity.com/n/492f9b46b46e28d3ce7da650cfe723e5?lang=en)
-- `2026-12-19` [Brazil AI bill draft gives CBIA a say over security incident reporting](https://www.machineidentitysecurity.com/n/3caf9b93aa12a263d2c264c6a308465c?lang=en)
-- `2026-12-19` [Brazil's Planejar confirms unauthorized access to planners' emails and passwords](https://www.machineidentitysecurity.com/n/603b7d0db234aba49d46fd7c62e05b1b?lang=en)
-- `2026-12-18` [LiteLLM fixes 9.8 flaw that grants proxy admin without login](https://www.machineidentitysecurity.com/n/29a11162872651599f6ab3e130e7a342?lang=en)
-- `2026-12-18` [LiteLLM patches flaws that hand over provider keys and proxy admin control](https://www.machineidentitysecurity.com/n/d3e2334141271a3e7c4d57e4aa73b34b?lang=en)
+- `2026-12-20` [GitHub account opens 20 PRs to steal CI secrets from gemini-cli and 10 other projects](https://www.machineidentitysecurity.com/n/15450dd27c6c94584b7f8d1ad476eb60?lang=en)
+- `2026-12-20` [AI agents used an exposed Entra secret to extort a food multinational](https://www.machineidentitysecurity.com/n/0676ac3a7bd611fc737c47402d3bad9a?lang=en)
+- `2026-12-20` [Fake Hugging Face model hid a prompt injection aimed at coding agents](https://www.machineidentitysecurity.com/n/84a88adc2c2d2beb467cad954c222d03?lang=en)
+- `2026-12-20` [CAPZ flaw lets a Kubernetes tenant act in Azure as another tenant's managed identity](https://www.machineidentitysecurity.com/n/a85e8a3eb25ff4be9c045805f268fd64?lang=en)
+- `2026-12-20` [Spain logs 33 breaches in 18 days; tax agency queries used valid certificates](https://www.machineidentitysecurity.com/n/61757a1485398388bbde75b6faf99ef6?lang=en)
 <!-- NEWS:END -->
 
 ### What I think about a lot
