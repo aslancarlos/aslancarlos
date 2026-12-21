@@ -86,11 +86,11 @@ The top row is what I find in most environments. The repos below show how to get
 Updated every morning from [machineidentitysecurity.com](https://www.machineidentitysecurity.com/?lang=en), a daily feed I curate.
 
 <!-- NEWS:START -->
-- `2026-12-20` [GitHub account opens 20 PRs to steal CI secrets from gemini-cli and 10 other projects](https://www.machineidentitysecurity.com/n/15450dd27c6c94584b7f8d1ad476eb60?lang=en)
-- `2026-12-20` [AI agents used an exposed Entra secret to extort a food multinational](https://www.machineidentitysecurity.com/n/0676ac3a7bd611fc737c47402d3bad9a?lang=en)
-- `2026-12-20` [Fake Hugging Face model hid a prompt injection aimed at coding agents](https://www.machineidentitysecurity.com/n/84a88adc2c2d2beb467cad954c222d03?lang=en)
-- `2026-12-20` [CAPZ flaw lets a Kubernetes tenant act in Azure as another tenant's managed identity](https://www.machineidentitysecurity.com/n/a85e8a3eb25ff4be9c045805f268fd64?lang=en)
-- `2026-12-20` [Spain logs 33 breaches in 18 days; tax agency queries used valid certificates](https://www.machineidentitysecurity.com/n/61757a1485398388bbde75b6faf99ef6?lang=en)
+- `2026-12-21` [5,050 fake skills use AI agents to install a Windows infostealer](https://www.machineidentitysecurity.com/n/75d5d63c041b7053bfa96b02b42d757c?lang=en)
+- `2026-12-21` [Mooncrack campaign hunts for keys in LiteLLM gateways and MCP tools](https://www.machineidentitysecurity.com/n/117a1fc4bcb6ed1eaa76f84b95c75670?lang=en)
+- `2026-12-21` [Vapor Panda uses ARTEX against 290 organizations and forges Kerberos tickets](https://www.machineidentitysecurity.com/n/ed45a84624eeafcfe2f098353ba351ff?lang=en)
+- `2026-12-21` [Employee account pulls 22,820 files after fake IT call on Teams](https://www.machineidentitysecurity.com/n/e76b947d6b0a7c9dadd08b6181f18535?lang=en)
+- `2026-12-21` [Quantum CatDV zero-day lets attackers create admin accounts without logging in](https://www.machineidentitysecurity.com/n/fb669d3bcbeda628c1cae44ababef9eb?lang=en)
 <!-- NEWS:END -->
 
 ### What I think about a lot
