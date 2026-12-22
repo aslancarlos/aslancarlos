@@ -86,11 +86,11 @@ The top row is what I find in most environments. The repos below show how to get
 Updated every morning from [machineidentitysecurity.com](https://www.machineidentitysecurity.com/?lang=en), a daily feed I curate.
 
 <!-- NEWS:START -->
-- `2026-12-21` [5,050 fake skills use AI agents to install a Windows infostealer](https://www.machineidentitysecurity.com/n/75d5d63c041b7053bfa96b02b42d757c?lang=en)
-- `2026-12-21` [Mooncrack campaign hunts for keys in LiteLLM gateways and MCP tools](https://www.machineidentitysecurity.com/n/117a1fc4bcb6ed1eaa76f84b95c75670?lang=en)
-- `2026-12-21` [Vapor Panda uses ARTEX against 290 organizations and forges Kerberos tickets](https://www.machineidentitysecurity.com/n/ed45a84624eeafcfe2f098353ba351ff?lang=en)
-- `2026-12-21` [Employee account pulls 22,820 files after fake IT call on Teams](https://www.machineidentitysecurity.com/n/e76b947d6b0a7c9dadd08b6181f18535?lang=en)
-- `2026-12-21` [Quantum CatDV zero-day lets attackers create admin accounts without logging in](https://www.machineidentitysecurity.com/n/fb669d3bcbeda628c1cae44ababef9eb?lang=en)
+- `2026-12-22` [Microsoft ties theft of Ivanti integration secrets to Storm-3429](https://www.machineidentitysecurity.com/n/b5926bf74295f6ae8e8bdd48f68a0451?lang=en)
+- `2026-12-22` [Microsoft ties Ivanti ITSM Cloud credential abuse to the Storm-3429 group](https://www.machineidentitysecurity.com/n/dc5720f34eef01d7e58a36d24916687f?lang=en)
+- `2026-12-22` [Yodeck cloud breach pushes crypto miner to customer screens](https://www.machineidentitysecurity.com/n/0c830da5f7d3fb085346663d995ca391?lang=en)
+- `2026-12-22` [Compromised technical credentials expose data of 26.5 million Yazio users](https://www.machineidentitysecurity.com/n/6ab7dc132f365a89ffed97fd3308c81f?lang=en)
+- `2026-12-22` [Milvus automation account ships pymilvus 3.0.6 with a credential stealer](https://www.machineidentitysecurity.com/n/c9c30ae85978e1962c4c5ea1e6477bb9?lang=en)
 <!-- NEWS:END -->
 
 ### What I think about a lot
