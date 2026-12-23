@@ -86,11 +86,11 @@ The top row is what I find in most environments. The repos below show how to get
 Updated every morning from [machineidentitysecurity.com](https://www.machineidentitysecurity.com/?lang=en), a daily feed I curate.
 
 <!-- NEWS:START -->
-- `2026-12-22` [Microsoft ties theft of Ivanti integration secrets to Storm-3429](https://www.machineidentitysecurity.com/n/b5926bf74295f6ae8e8bdd48f68a0451?lang=en)
-- `2026-12-22` [Microsoft ties Ivanti ITSM Cloud credential abuse to the Storm-3429 group](https://www.machineidentitysecurity.com/n/dc5720f34eef01d7e58a36d24916687f?lang=en)
-- `2026-12-22` [Yodeck cloud breach pushes crypto miner to customer screens](https://www.machineidentitysecurity.com/n/0c830da5f7d3fb085346663d995ca391?lang=en)
-- `2026-12-22` [Compromised technical credentials expose data of 26.5 million Yazio users](https://www.machineidentitysecurity.com/n/6ab7dc132f365a89ffed97fd3308c81f?lang=en)
-- `2026-12-22` [Milvus automation account ships pymilvus 3.0.6 with a credential stealer](https://www.machineidentitysecurity.com/n/c9c30ae85978e1962c4c5ea1e6477bb9?lang=en)
+- `2026-12-23` [Forgejo urges disabling Actions over an unpatched flaw already exploited](https://www.machineidentitysecurity.com/n/7579ae4a8995e7eda1b0f9894165417b?lang=en)
+- `2026-12-23` [Attacker returns to Scylla Cloud with credentials deleted from Jenkins but never revoked](https://www.machineidentitysecurity.com/n/8a20cf1ba61b9cd6153107572d8594af?lang=en)
+- `2026-12-23` [Nearly half of firms give AI agents static keys or shared service accounts](https://www.machineidentitysecurity.com/n/2106658bffa77255941fa41a6c3a80ae?lang=en)
+- `2026-12-23` [Demon Cookies kit steals Microsoft 365 session cookies and bypasses MFA](https://www.machineidentitysecurity.com/n/402a31bbdf1de31152663aeeb726be88?lang=en)
+- `2026-12-23` [NVIDIA fixes 13 Dynamo flaws, one allowing unauthenticated remote code execution](https://www.machineidentitysecurity.com/n/48c1113215702c8ff83f672f36a0e7ce?lang=en)
 <!-- NEWS:END -->
 
 ### What I think about a lot
