@@ -86,11 +86,11 @@ The top row is what I find in most environments. The repos below show how to get
 Updated every morning from [machineidentitysecurity.com](https://www.machineidentitysecurity.com/?lang=en), a daily feed I curate.
 
 <!-- NEWS:START -->
-- `2026-12-23` [Forgejo urges disabling Actions over an unpatched flaw already exploited](https://www.machineidentitysecurity.com/n/7579ae4a8995e7eda1b0f9894165417b?lang=en)
-- `2026-12-23` [Attacker returns to Scylla Cloud with credentials deleted from Jenkins but never revoked](https://www.machineidentitysecurity.com/n/8a20cf1ba61b9cd6153107572d8594af?lang=en)
-- `2026-12-23` [Nearly half of firms give AI agents static keys or shared service accounts](https://www.machineidentitysecurity.com/n/2106658bffa77255941fa41a6c3a80ae?lang=en)
-- `2026-12-23` [Demon Cookies kit steals Microsoft 365 session cookies and bypasses MFA](https://www.machineidentitysecurity.com/n/402a31bbdf1de31152663aeeb726be88?lang=en)
-- `2026-12-23` [NVIDIA fixes 13 Dynamo flaws, one allowing unauthenticated remote code execution](https://www.machineidentitysecurity.com/n/48c1113215702c8ff83f672f36a0e7ce?lang=en)
+- `2026-12-24` [One Amadeus system account credential exposed bookings at four airlines](https://www.machineidentitysecurity.com/n/74ca0bb457db0423dfcb9088ca868b91?lang=en)
+- `2026-12-24` [PaperCut NG and MF hit by zero-day attack chains built with AI help](https://www.machineidentitysecurity.com/n/bad76fd374b1eb4c6836cfc2c0880a28?lang=en)
+- `2026-12-24` [Zscaler: Android malware asks Gemini and DeepSeek what to do next](https://www.machineidentitysecurity.com/n/7aaba85543a350f3482597d226ad3f85?lang=en)
+- `2026-12-24` [Quest survey: 65% call non-human identities the hardest to secure](https://www.machineidentitysecurity.com/n/cccf07ccafc1007f66738a036c0d1c59?lang=en)
+- `2026-12-24` [NHG Health breach in Singapore reaches data of 1.1 million patients](https://www.machineidentitysecurity.com/n/e8c7aa98a145a808afdb8c34d1ffe4fb?lang=en)
 <!-- NEWS:END -->
 
 ### What I think about a lot
