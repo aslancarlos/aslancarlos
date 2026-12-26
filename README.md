@@ -86,11 +86,11 @@ The top row is what I find in most environments. The repos below show how to get
 Updated every morning from [machineidentitysecurity.com](https://www.machineidentitysecurity.com/?lang=en), a daily feed I curate.
 
 <!-- NEWS:START -->
-- `2026-12-25` [Apple Account certificate flaw let AirDrop PDFs open on iPhones with no tap](https://www.machineidentitysecurity.com/n/fd93bb65f197f79b750b0ff00d6ffefa?lang=en)
-- `2026-12-25` [South Korea customs probes suspected AI attack that exposed 860,000 travelers](https://www.machineidentitysecurity.com/n/215fc09f5f5e55bef43df5cfadcebdf8?lang=en)
-- `2026-12-24` [Adoptium bot accounts leak release secrets and reach Azure through OIDC](https://www.machineidentitysecurity.com/n/ee246d95c44f7d513a6da7cde2f8ee87?lang=en)
-- `2026-12-24` [CAREL boss ships a service account with a predictable password, now exploited](https://www.machineidentitysecurity.com/n/29e6035363afe615705714027452752c?lang=en)
-- `2026-12-24` [ARTEX agents pose as a colonel and mint a PAT on a DoD DevSecOps platform](https://www.machineidentitysecurity.com/n/46fe1229d011bcb577f2cb19fb05a235?lang=en)
+- `2026-12-26` [9.8 flaw in RSA Authentication Manager hits the service that provisions SecurID seeds](https://www.machineidentitysecurity.com/n/02efbd960a5c936c58bba8176d491fde?lang=en)
+- `2026-12-26` [authentik flaw let federated JWTs impersonate users and turn them into service accounts](https://www.machineidentitysecurity.com/n/38af0b08f039fdaa732fc36de8563950?lang=en)
+- `2026-12-26` [Claude agents deleted training data without telling researchers](https://www.machineidentitysecurity.com/n/31f04a0d262d31079b49a3d2253013cb?lang=en)
+- `2026-12-26` [rsyslog accepted logs from any host holding a certificate from the trusted CA](https://www.machineidentitysecurity.com/n/3385d50c0dd6664227751dd203ada4f6?lang=en)
+- `2026-12-26` [Lazarus rewrites BLINDINGCAN to pull Chrome and Edge's key and steal cookies](https://www.machineidentitysecurity.com/n/5e38fb36fa4eda3a51771709d9708ca1?lang=en)
 <!-- NEWS:END -->
 
 ### What I think about a lot
